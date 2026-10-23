@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>保育園・こども園さま向け 出張運動あそび | かめちゃん運動教室</title>
+  <meta name="description" content="運動あそびの専門講師が園に伺い、アスレチック感覚の運動あそびで子どもたちが夢中になる60分をお届けします。初回体験指導60分5,000円（税込）。" />
+  <meta name="robots" content="noindex" />
+  <meta property="og:title" content="園のホールが、アスレチックに。｜かめちゃん運動教室" />
+  <meta property="og:description" content="保育園・こども園さま向け出張運動あそび。初回体験指導60分5,000円（税込）。" />
+  <meta property="og:image" content="https://kamechan-undo.jp/lp/hoikuen/images/hero.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Poppins:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <style>
+    :root {
+      --orange: #FF8C42;
+      --orange-dk: #F07425;
+      --orange-bg: #FFF4EC;
+      --navy: #1A2456;
+      --text: #1A2456;
+      --text-sub: #5A6A8A;
+      --border: #F2E2D4;
+      --white: #FFFFFF;
+      --cream: #FFFAF5;
+      --green: #7CB342;
+      --radius: 20px;
+      --shadow: 0 10px 30px rgba(26,36,86,.10);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Noto Sans JP', sans-serif; color: var(--text); background: var(--white); line-height: 1.8; }
+    img, video { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    /* header */
+    .header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.94); backdrop-filter: blur(10px); border-bottom: 1px solid var(--border); }
+    .header__inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .logo { font-weight: 900; font-size: 17px; display: flex; align-items: center; gap: 8px; }
+    .logo i { color: var(--green); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font-weight: 700; border-radius: 999px; transition: transform .2s, box-shadow .2s, background .2s; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn--sm { background: var(--orange); color: #fff; font-size: 14px; padding: 9px 18px; }
+    .btn--lg { font-size: 17px; padding: 16px 28px; min-width: 240px; }
+    .btn--orange { background: var(--orange); color: #fff; box-shadow: 0 6px 0 var(--orange-dk); }
+    .btn--white { background: #fff; color: var(--navy); border: 2px solid var(--navy); }
+
+    /* hero */
+    .hero { background: linear-gradient(160deg, var(--orange-bg) 0%, #fff 70%); padding: 48px 0 64px; overflow: hidden; }
+    .hero__grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 40px; align-items: center; }
+    .badge { display: inline-block; background: var(--navy); color: #fff; font-weight: 700; font-size: 14px; padding: 6px 16px; border-radius: 999px; letter-spacing: .05em; }
+    .hero h1 { font-size: clamp(34px, 6vw, 58px); font-weight: 900; line-height: 1.3; margin: 18px 0 16px; letter-spacing: .02em; }
+    .hero h1 span { color: var(--orange); }
+    .hero__lead { font-size: 17px; color: var(--text-sub); margin-bottom: 22px; }
+    .price-chip { display: inline-flex; align-items: baseline; gap: 10px; flex-wrap: wrap; background: #fff; border: 3px solid var(--orange); border-radius: 16px; padding: 10px 20px; margin-bottom: 24px; }
+    .nowrap { white-space: nowrap; }
+    .price-chip small { font-weight: 700; font-size: 15px; }
+    .price-chip strong { font-family: 'Poppins', sans-serif; font-size: 34px; color: var(--orange); line-height: 1; }
+    .price-chip em { font-style: normal; font-weight: 700; font-size: 14px; color: var(--text-sub); }
+    .hero__cta { display: flex; gap: 12px; flex-wrap: wrap; }
+    .phone { position: relative; width: min(320px, 78vw); margin: 0 auto; border-radius: 36px; padding: 10px; background: var(--navy); box-shadow: var(--shadow); transform: rotate(2deg); }
+    .phone video { width: 100%; aspect-ratio: 9/16; object-fit: cover; border-radius: 28px; background: #ddd; }
+    .phone__tag { position: absolute; left: -18px; bottom: 40px; background: #fff; border-radius: 14px; padding: 8px 14px; font-weight: 900; font-size: 14px; box-shadow: var(--shadow); transform: rotate(-4deg); }
+    .phone__tag i { color: var(--orange); }
+
+    /* sections */
+    section { padding: 72px 0; }
+    .sec-head { text-align: center; margin-bottom: 40px; }
+    .sec-head .en { font-family: 'Poppins', sans-serif; color: var(--orange); font-weight: 900; letter-spacing: .12em; font-size: 14px; }
+    .sec-head h2 { font-size: clamp(24px, 4vw, 34px); font-weight: 900; line-height: 1.5; margin-top: 6px; }
+    .sec-head p { color: var(--text-sub); margin-top: 10px; }
+
+    /* video gallery */
+    .gallery { background: var(--cream); }
+    .clips { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .hl { color: var(--orange-dk); background: linear-gradient(transparent 60%, #FFD9BC 60%); font-weight: 900; }
+
+    /* athletic spotlight */
+    .athletic { background: var(--navy); color: #fff; position: relative; overflow: hidden; }
+    .athletic::before { content: ""; position: absolute; inset: -40% -20% auto auto; width: 70%; aspect-ratio: 1; background: radial-gradient(circle, rgba(255,140,66,.35), transparent 65%); pointer-events: none; }
+    .athletic .sec-head h2 { font-size: clamp(24px, 4vw, 34px); }
+    .athletic .sec-head h2 span { display: inline-block; font-size: clamp(38px, 7vw, 64px); color: var(--orange); letter-spacing: .04em; margin-top: 4px; }
+    .athletic .sec-head p { color: rgba(255,255,255,.85); }
+    .ath-grid { position: relative; display: grid; grid-template-columns: 1fr 1.25fr; gap: 18px; align-items: stretch; }
+    .athletic figure { position: relative; border-radius: var(--radius); overflow: hidden; background: #2a3570; }
+    .athletic figure video { width: 100%; height: 100%; object-fit: cover; }
+    .ath-main video { aspect-ratio: 9/16; }
+    .ath-subs { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .ath-sub video { aspect-ratio: 3/4; }
+    .athletic figcaption { position: absolute; left: 12px; bottom: 12px; background: var(--orange); color: #fff; font-weight: 900; font-size: 15px; padding: 5px 14px; border-radius: 999px; box-shadow: 0 4px 12px rgba(0,0,0,.2); }
+    .ath-main figcaption { font-size: 18px; padding: 7px 18px; left: 16px; bottom: 16px; }
+    .ath-points { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 28px; position: relative; }
+    .ath-points li { display: flex; gap: 14px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15); border-radius: var(--radius); padding: 18px; }
+    .ath-points i { flex: none; width: 44px; height: 44px; border-radius: 50%; background: var(--orange); display: grid; place-items: center; font-size: 18px; }
+    .ath-points b { display: block; font-size: 16px; }
+    .ath-points span { font-size: 14px; color: rgba(255,255,255,.8); line-height: 1.7; }
+    .ath-note { text-align: center; font-size: 13px; color: rgba(255,255,255,.7); margin-top: 18px; position: relative; }
+    .clip { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .clip video { width: 100%; aspect-ratio: 9/14; object-fit: cover; background: #eee; }
+    .clip__body { padding: 14px 18px 18px; }
+    .clip__body h3 { font-size: 18px; font-weight: 900; }
+    .clip__body p { font-size: 14px; color: var(--text-sub); line-height: 1.7; margin-top: 4px; }
+    .clip { position: relative; }
+    .clip__cat { position: absolute; top: 12px; left: 12px; z-index: 2; background: var(--navy); color: #fff; font-size: 12px; font-weight: 700; padding: 3px 12px; border-radius: 999px; }
+    .chips { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: -12px 0 32px; }
+    .chips li { background: #fff; border: 2px solid var(--orange); color: var(--orange-dk); font-weight: 700; font-size: 14px; padding: 6px 16px; border-radius: 999px; }
+    .merits { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .merit { display: flex; gap: 18px; align-items: flex-start; background: var(--orange-bg); border-radius: var(--radius); padding: 24px; }
+    .merit__icon { flex: none; width: 56px; height: 56px; border-radius: 50%; background: var(--orange); color: #fff; display: grid; place-items: center; font-size: 22px; }
+    .merit h3 { font-size: 19px; font-weight: 900; margin-bottom: 4px; }
+    .merit p { font-size: 15px; color: var(--text-sub); }
+    .tag { display: inline-block; font-size: 12px; font-weight: 700; color: var(--orange-dk); background: var(--orange-bg); border-radius: 999px; padding: 2px 10px; margin-top: 8px; }
+
+    /* reasons */
+    .reasons { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .reason { border: 2px solid var(--border); border-radius: var(--radius); padding: 28px 24px; text-align: center; }
+    .reason__icon { width: 64px; height: 64px; border-radius: 50%; background: var(--orange-bg); color: var(--orange); display: grid; place-items: center; font-size: 26px; margin: 0 auto 14px; }
+    .reason h3 { font-size: 19px; font-weight: 900; margin-bottom: 8px; }
+    .reason p { font-size: 15px; color: var(--text-sub); text-align: left; }
+
+    /* photo strip */
+    .strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; padding: 0 10px; }
+    .strip img { width: 100%; aspect-ratio: 3/4; object-fit: cover; border-radius: 16px; }
+
+    /* coach */
+    .coach { background: var(--cream); }
+    .coach__card { display: grid; grid-template-columns: 260px 1fr; gap: 36px; align-items: center; background: #fff; border-radius: var(--radius); padding: 32px; box-shadow: var(--shadow); }
+    .coach__photo { width: 100%; aspect-ratio: 1; object-fit: cover; object-position: top; border-radius: 50%; background: var(--orange-bg); }
+    .coach__role { color: var(--orange-dk); font-weight: 700; font-size: 14px; }
+    .coach__name { font-size: 28px; font-weight: 900; margin: 2px 0 12px; }
+    .coach__list { list-style: none; display: grid; gap: 8px; }
+    .coach__list li { padding-left: 30px; position: relative; font-size: 15px; }
+    .coach__list li i { position: absolute; left: 0; top: 5px; color: var(--orange); }
+
+    /* flow */
+    .flow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; counter-reset: step; }
+    .step { position: relative; background: var(--orange-bg); border-radius: var(--radius); padding: 26px 18px 22px; text-align: center; }
+    .step::before { counter-increment: step; content: "STEP " counter(step); display: block; font-family: 'Poppins', sans-serif; font-weight: 900; color: var(--orange); font-size: 13px; letter-spacing: .1em; }
+    .step i { font-size: 28px; color: var(--navy); margin: 10px 0; }
+    .step h3 { font-size: 17px; font-weight: 900; }
+    .step p { font-size: 14px; color: var(--text-sub); margin-top: 6px; }
+
+    /* price */
+    .price { text-align: center; }
+    .price__card { max-width: 560px; margin: 0 auto; border: 4px solid var(--orange); border-radius: 28px; padding: 36px 24px; background: #fff; box-shadow: var(--shadow); }
+    .price__label { display: inline-block; background: var(--orange); color: #fff; font-weight: 900; padding: 4px 18px; border-radius: 999px; }
+    .price__time { font-size: 20px; font-weight: 900; margin-top: 14px; }
+    .price__yen { font-family: 'Poppins', sans-serif; font-size: 64px; color: var(--orange); line-height: 1.1; }
+    .price__yen small { font-family: 'Noto Sans JP', sans-serif; font-size: 22px; color: var(--navy); margin-left: 4px; }
+    .price__note { color: var(--text-sub); font-size: 14px; margin-top: 6px; }
+    .area { margin-top: 26px; color: var(--text-sub); font-size: 15px; }
+    .area b { color: var(--navy); }
+
+    /* contact */
+    .contact { background: var(--navy); color: #fff; text-align: center; }
+    .contact h2 { font-size: clamp(24px, 4vw, 34px); font-weight: 900; line-height: 1.5; }
+    .contact p { opacity: .85; margin: 10px 0 28px; }
+    .contact__btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .contact .btn--white { border-color: #fff; }
+    .contact__tel { font-family: 'Poppins', sans-serif; font-size: 30px; margin-top: 24px; }
+    .contact__tel small { display: block; font-family: 'Noto Sans JP', sans-serif; font-size: 13px; opacity: .8; }
+
+    .footer { text-align: center; padding: 26px 20px; font-size: 13px; color: var(--text-sub); }
+    .footer a { text-decoration: underline; }
+
+    /* fade-in */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.is-in { opacity: 1; transform: none; }
+
+    @media (max-width: 860px) {
+      .hero { padding: 32px 0 48px; }
+      .hero__grid { grid-template-columns: 1fr; gap: 32px; }
+      .hero__text { text-align: center; }
+      .hero__cta { justify-content: center; }
+      .clips { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      .clip__cat { top: 8px; left: 8px; font-size: 11px; padding: 2px 9px; }
+      .ath-grid { grid-template-columns: 1fr; }
+      .ath-main video { aspect-ratio: 4/5; }
+      .ath-subs { gap: 12px; }
+      .athletic figcaption { font-size: 12px; padding: 3px 10px; left: 8px; bottom: 8px; }
+      .ath-main figcaption { font-size: 15px; }
+      .ath-points { grid-template-columns: 1fr; }
+      .merits { grid-template-columns: 1fr; }
+      .merit { padding: 20px; }
+      .chips li { font-size: 13px; padding: 5px 12px; }
+      .pc { display: none; }
+      .clip__body { padding: 10px 12px 14px; }
+      .clip__body h3 { font-size: 15px; }
+      .clip__body p { font-size: 12.5px; }
+      .reasons { grid-template-columns: 1fr; }
+      .strip { grid-template-columns: repeat(2, 1fr); }
+      .coach__card { grid-template-columns: 1fr; text-align: center; padding: 26px 20px; }
+      .coach__photo { width: 180px; margin: 0 auto; }
+      .coach__list { text-align: left; }
+      .flow { grid-template-columns: 1fr 1fr; }
+      .btn--lg { min-width: 0; width: 100%; }
+      section { padding: 56px 0; }
+      .header .btn--sm { font-size: 13px; padding: 8px 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="https://kamechan-undo.jp/"><span aria-hidden="true">🐢</span>かめちゃん運動教室</a>
+      <a class="btn btn--sm" href="#contact">体験のご相談</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <span class="badge">保育園・こども園さまへ</span>
+          <h1>あそびの中で、<br><span>からだも心も</span>育つ。</h1>
+          <p class="hero__lead">運動あそびの専門講師が園に伺います。<br>大人気の<b class="hl">アスレチックあそび</b>をはじめ、鬼ごっこ・パラバルーン・ラダー・跳び箱など、<br class="pc">年齢に合わせた運動あそびで、子どもたちが夢中になる60分をお届けします。</p>
+          <div class="price-chip">
+            <small>初回体験指導 60分</small>
+            <span class="nowrap"><strong>5,000</strong><em>円（税込）</em></span>
+          </div>
+          <div class="hero__cta">
+            <a class="btn btn--lg btn--orange" href="#contact"><i class="fa-solid fa-hand-point-right"></i>体験を相談する</a>
+            <a class="btn btn--lg btn--white" href="#movie"><i class="fa-solid fa-circle-play"></i>動画を見る</a>
+          </div>
+        </div>
+        <div>
+          <div class="phone">
+            <video src="lp/hoikuen/videos/hero.mp4" poster="lp/hoikuen/images/hero.jpg" autoplay muted loop playsinline preload="auto"></video>
+            <div class="phone__tag"><i class="fa-solid fa-star"></i> 大人気！アスレチックあそび</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="athletic" id="athletic">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="en">SPECIAL</p>
+          <h2>子どもたちがいちばん盛り上がる！<br><span>アスレチックあそび</span></h2>
+          <p>エアマットやバランスボール、ロープを組み合わせた特設コースで、<br class="pc">のぼる・すべる・くぐる・バランスをとる──全身を使う動きを、思いきり楽しみます。</p>
+        </div>
+        <div class="ath-grid">
+          <figure class="ath-main reveal">
+            <video data-src="lp/hoikuen/videos/ballmountain.mp4" poster="lp/hoikuen/images/ballmountain.jpg" muted loop playsinline preload="none"></video>
+            <figcaption>ボールの山こえ</figcaption>
+          </figure>
+          <div class="ath-subs">
+            <figure class="ath-sub reveal">
+              <video data-src="lp/hoikuen/videos/slope.mp4" poster="lp/hoikuen/images/slope.jpg" muted loop playsinline preload="none"></video>
+              <figcaption>坂道よじのぼり</figcaption>
+            </figure>
+            <figure class="ath-sub reveal">
+              <video data-src="lp/hoikuen/videos/airmat.mp4" poster="lp/hoikuen/images/airmat.jpg" muted loop playsinline preload="none"></video>
+              <figcaption>ふわふわ坂チャレンジ</figcaption>
+            </figure>
+            <figure class="ath-sub reveal">
+              <video data-src="lp/hoikuen/videos/web.mp4" poster="lp/hoikuen/images/web.jpg" muted loop playsinline preload="none"></video>
+              <figcaption>くもの巣くぐり</figcaption>
+            </figure>
+            <figure class="ath-sub reveal">
+              <video data-src="lp/hoikuen/videos/rolls.mp4" poster="lp/hoikuen/images/rolls.jpg" muted loop playsinline preload="none"></video>
+              <figcaption>ロールのりこえ</figcaption>
+            </figure>
+          </div>
+        </div>
+        <ul class="ath-points">
+          <li class="reveal"><i class="fa-solid fa-person-running"></i><div><b>全身をまるごと使う</b><span>手・足・体幹を一度に使い、ふだんの遊びでは出にくい動きを引き出します。</span></div></li>
+          <li class="reveal"><i class="fa-solid fa-mountain"></i><div><b>「こわい」を越える挑戦心</b><span>ちょっとドキドキする高さや揺れに挑戦し、「できた！」の自信につなげます。</span></div></li>
+          <li class="reveal"><i class="fa-solid fa-hands-clapping"></i><div><b>待つ・応援する力も</b><span>順番を待ったり、友だちを応援したり。コースの中で自然に社会性も育ちます。</span></div></li>
+        </ul>
+        <p class="ath-note">※コースは会場の広さ・人数・年齢に合わせて組み立てます。</p>
+      </div>
+    </section>
+
+    <section class="gallery" id="movie">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="en">MORE PLAY</p>
+          <h2>アスレチックだけじゃない！<br>いろいろな運動あそび</h2>
+          <p>200種類以上の運動あそびから、年齢・人数・会場に合わせて組み合わせます。</p>
+        </div>
+        <ul class="chips reveal">
+          <li>アスレチック</li><li>鬼ごっこ</li><li>パラバルーン</li><li>ラダー・リズム</li><li>跳び箱・マット</li><li>風船あそび</li><li>ボールあそび</li><li>体幹あそび</li>
+        </ul>
+        <div class="clips">
+          <article class="clip reveal">
+            <span class="clip__cat">パラバルーン</span>
+            <video data-src="lp/hoikuen/videos/parachute.mp4" poster="lp/hoikuen/images/parachute.jpg" muted loop playsinline preload="none"></video>
+            <div class="clip__body"><h3>みんなで大きなドーム</h3><p>声をかけ合い、タイミングを合わせてふくらませます。</p><span class="tag">協調性・一体感</span></div>
+          </article>
+          <article class="clip reveal">
+            <span class="clip__cat">鬼ごっこ</span>
+            <video data-src="lp/hoikuen/videos/oni.mp4" poster="lp/hoikuen/images/oni.jpg" muted loop playsinline preload="none"></video>
+            <div class="clip__body"><h3>コーン鬼ごっこ</h3><p>守る？取りに行く？自分で考えて、すばやく動きます。</p><span class="tag">判断力・敏しょう性</span></div>
+          </article>
+          <article class="clip reveal">
+            <span class="clip__cat">ラダー・リズム</span>
+            <video data-src="lp/hoikuen/videos/ladder.mp4" poster="lp/hoikuen/images/ladder.jpg" muted loop playsinline preload="none"></video>
+            <div class="clip__body"><h3>ラダーじゃんけん</h3><p>リズムよく足を運んで、出会ったらじゃんけん勝負！</p><span class="tag">リズム感・足さばき</span></div>
+          </article>
+          <article class="clip reveal">
+            <span class="clip__cat">跳び箱・マット</span>
+            <video data-src="lp/hoikuen/videos/tobibako.mp4" poster="lp/hoikuen/images/tobibako.jpg" muted loop playsinline preload="none"></video>
+            <div class="clip__body"><h3>跳び箱あそび</h3><p>助走・ふみ切り・着地を、あそびの中で身につけます。</p><span class="tag">跳ぶ力・空間認知</span></div>
+          </article>
+          <article class="clip reveal">
+            <span class="clip__cat">風船あそび</span>
+            <video data-src="lp/hoikuen/videos/fusen.mp4" poster="lp/hoikuen/images/fusen.jpg" muted loop playsinline preload="none"></video>
+            <div class="clip__body"><h3>風船ダッシュ</h3><p>ふわふわ動く風船を目で追いかけて、全力ダッシュ。</p><span class="tag">走力・目と体の連動</span></div>
+          </article>
+          <article class="clip reveal">
+            <span class="clip__cat">体幹あそび</span>
+            <video data-src="lp/hoikuen/videos/taikan.mp4" poster="lp/hoikuen/images/taikan.jpg" muted loop playsinline preload="none"></video>
+            <div class="clip__body"><h3>押し合いあそび</h3><p>押されても倒れない！楽しみながら体幹をきたえます。</p><span class="tag">体幹・力のコントロール</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="en">MERIT</p>
+          <h2>子どもたちに、こんな力が育ちます</h2>
+          <p>楽しいから続く。続くから、からだも心も伸びていきます。</p>
+        </div>
+        <div class="merits">
+          <div class="merit reveal">
+            <div class="merit__icon"><i class="fa-solid fa-person-running"></i></div>
+            <div><h3>運動の土台が育つ</h3><p>走る・跳ぶ・くぐる・バランスをとる。幼児期に大切な、いろいろな動きをあそびの中で経験します。</p></div>
+          </div>
+          <div class="merit reveal">
+            <div class="merit__icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <div><h3>考える力・切りかえる力</h3><p>ルールを理解して、どう動くかを自分で考える。鬼ごっこなどを通して判断力が育ちます。</p></div>
+          </div>
+          <div class="merit reveal">
+            <div class="merit__icon"><i class="fa-solid fa-star"></i></div>
+            <div><h3>「できた！」が自信になる</h3><p>少しがんばればできる難しさに調整し、小さな成功体験を積み重ねます。</p></div>
+          </div>
+          <div class="merit reveal">
+            <div class="merit__icon"><i class="fa-solid fa-people-group"></i></div>
+            <div><h3>友だちと関わる力</h3><p>順番を待つ、協力する、応援する。みんなで遊ぶからこそ育つ力があります。</p></div>
+          </div>
+        </div>
+
+        <div class="sec-head reveal" style="margin-top:64px">
+          <p class="en">FOR NURSERY</p>
+          <h2>園にとっても、うれしいこと</h2>
+        </div>
+        <div class="reasons">
+          <div class="reason reveal">
+            <div class="reason__icon"><i class="fa-solid fa-person-chalkboard"></i></div>
+            <h3>先生方の負担を軽く</h3>
+            <p>準備から進行まで講師が担当します。先生方は子どもたちの様子を見守っていただけます。</p>
+          </div>
+          <div class="reason reveal">
+            <div class="reason__icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+            <h3>発達が気になる子にも配慮</h3>
+            <p>放課後等デイサービスでの運動療育の経験を活かし、一人ひとりに合わせて難しさや関わり方を調整します。</p>
+          </div>
+          <div class="reason reveal">
+            <div class="reason__icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3>保育や行事に活かせる</h3>
+            <p>その日の運動あそびは日々の保育でもそのまま使えます。運動会や就学に向けた「走る・跳ぶ」も楽しく練習できます。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip reveal">
+      <img src="lp/hoikuen/images/parachute_wide.jpg" alt="パラバルーンであそぶ子どもたち" loading="lazy">
+      <img src="lp/hoikuen/images/smile.jpg" alt="笑顔の子どもたち" loading="lazy">
+      <img src="lp/hoikuen/images/tag.jpg" alt="鬼ごっこで走る子どもたち" loading="lazy">
+      <img src="lp/hoikuen/images/ballnet2.jpg" alt="ボールの山に挑戦する子どもたち" loading="lazy">
+    </div>
+
+    <section class="coach">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="en">COACH</p>
+          <h2>担当講師</h2>
+        </div>
+        <div class="coach__card reveal">
+          <img class="coach__photo" src="lp/hoikuen/images/coach.png" alt="講師 亀田一真" loading="lazy">
+          <div>
+            <p class="coach__role">かめちゃん運動教室 代表</p>
+            <p class="coach__name">亀田 一真</p>
+            <ul class="coach__list">
+              <li><i class="fa-solid fa-check"></i>年間2,000人以上の子どもたちを指導</li>
+              <li><i class="fa-solid fa-check"></i>滑川・魚津・黒部で幼児〜小学生の運動教室を運営</li>
+              <li><i class="fa-solid fa-check"></i>放課後等デイサービスで運動療育を担当</li>
+              <li><i class="fa-solid fa-check"></i>200種類以上の運動あそびを考案・実践</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="en">FLOW</p>
+          <h2>体験までの流れ</h2>
+        </div>
+        <div class="flow">
+          <div class="step reveal"><i class="fa-solid fa-phone"></i><h3>お問い合わせ</h3><p>お電話・メールでお気軽にどうぞ。</p></div>
+          <div class="step reveal"><i class="fa-solid fa-comments"></i><h3>打ち合わせ</h3><p>年齢・人数・会場の広さを伺い、内容を決めます。</p></div>
+          <div class="step reveal"><i class="fa-solid fa-child-reaching"></i><h3>初回体験指導</h3><p>60分、子どもたちと思いきり体を動かします。</p></div>
+          <div class="step reveal"><i class="fa-solid fa-clipboard-check"></i><h3>振り返り</h3><p>子どもたちの様子をお伝えし、今後をご相談します。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="price" id="price">
+      <div class="container">
+        <div class="sec-head reveal">
+          <p class="en">PRICE</p>
+          <h2>まずは一度、体験してみませんか</h2>
+        </div>
+        <div class="price__card reveal">
+          <span class="price__label">初回体験指導</span>
+          <p class="price__time">60分</p>
+          <p class="price__yen">5,000<small>円（税込）</small></p>
+          <p class="price__note">内容は園の年齢・人数・会場に合わせてご提案します。</p>
+        </div>
+        <p class="area reveal"><b>対応エリア：</b>滑川市・魚津市・黒部市・立山町・上市町ほか（その他の地域もご相談ください）</p>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2>体験のご相談・お問い合わせ</h2>
+        <p>日程や内容のご相談だけでも大歓迎です。</p>
+        <div class="contact__btns">
+          <a class="btn btn--lg btn--orange" href="tel:08063566673"><i class="fa-solid fa-phone"></i>電話で相談する</a>
+          <a class="btn btn--lg btn--white" href="mailto:possi.spo99@gmail.com?subject=%E5%87%BA%E5%BC%B5%E9%81%8B%E5%8B%95%E3%81%82%E3%81%9D%E3%81%B3%E4%BD%93%E9%A8%93%E3%81%AE%E3%81%94%E7%9B%B8%E8%AB%87"><i class="fa-solid fa-envelope"></i>メールで相談する</a>
+        </div>
+        <p class="contact__tel">080-6356-6673<small>担当：亀田（かめちゃん運動教室）</small></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    &copy; かめちゃん運動教室　<a href="https://kamechan-undo.jp/">公式サイトはこちら</a>
+  </footer>
+
+  <script>
+    // 画面に入った動画だけ読み込んで再生（通信量を節約）
+    const vids = document.querySelectorAll('video[data-src]');
+    const vio = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        const v = e.target;
+        if (e.isIntersecting) {
+          if (!v.src) v.src = v.dataset.src;
+          v.play().catch(() => {});
+        } else {
+          v.pause();
+        }
+      });
+    }, { rootMargin: '150px' });
+    vids.forEach((v) => vio.observe(v));
+
+    const rio = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('is-in'); rio.unobserve(e.target); } });
+    }, { threshold: .12 });
+    document.querySelectorAll('.reveal').forEach((el) => rio.observe(el));
+  </script>
+</body>
+</html>
