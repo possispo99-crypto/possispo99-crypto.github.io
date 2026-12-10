@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027年度（4月〜）料金・しくみ変更のお知らせ｜かめちゃん運動教室</title>
+  <meta name="description" content="かめちゃん運動教室は2027年4月から全クラス月謝制（月5,500円）になります。毎月1回のお休み・振替・5回券・年会費・今お持ちのチケットの扱いなど、変更点をまとめてご案内します。" />
+  <link rel="canonical" href="https://kamechan-undo.jp/kaitei2027.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&family=Poppins:wght@700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" />
+  <style>
+    :root{
+      --orange:#FF6B1A; --orange-lt:#FF8C42; --orange-bg:#FFF4EC;
+      --navy:#1A2456; --text:#1A2456; --text-sub:#5A6A8A;
+      --border:#E8EBF4; --white:#FFFFFF; --bg:#F7F8FC;
+      --line:#06C755;
+      --radius:16px; --radius-lg:24px;
+      --shadow:0 8px 32px rgba(26,36,86,.12);
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Noto Sans JP',sans-serif;color:var(--text);background:var(--white);line-height:1.8;}
+    img{max-width:100%;height:auto;display:block;}
+    a{color:inherit;text-decoration:none;}
+    .container{max-width:680px;margin:0 auto;padding:0 20px;}
+
+    .header{position:sticky;top:0;z-index:900;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);}
+    .header__inner{display:flex;align-items:center;justify-content:space-between;height:60px;}
+    .logo{display:flex;align-items:center;gap:8px;font-weight:900;color:var(--navy);font-size:1.05rem;}
+    .logo__icon{width:34px;height:34px;background:var(--orange);border-radius:9px;display:flex;align-items:center;justify-content:center;color:#fff;}
+    .logo span{color:var(--orange);}
+    .btn-line{display:inline-flex;align-items:center;gap:7px;background:var(--line);color:#fff;font-weight:700;padding:9px 16px;border-radius:99px;font-size:.85rem;white-space:nowrap;}
+
+    .hero{background:linear-gradient(160deg,var(--navy),#2D3A7C);color:#fff;text-align:center;padding:54px 20px 60px;position:relative;overflow:hidden;}
+    .hero__badge{display:inline-block;background:var(--orange);color:#fff;font-weight:700;font-size:.85rem;padding:6px 18px;border-radius:99px;margin-bottom:18px;}
+    .hero h1{font-size:2rem;font-weight:900;line-height:1.4;margin-bottom:14px;}
+    .hero h1 em{color:#FFD56B;font-style:normal;}
+    .hero p{font-size:1rem;color:#D9DEF0;}
+
+    section{padding:44px 0;}
+    .section--bg{background:var(--bg);}
+    .label{display:inline-block;color:var(--orange);font-weight:700;font-size:.8rem;letter-spacing:.08em;margin-bottom:8px;}
+    .title{font-size:1.4rem;font-weight:900;color:var(--navy);margin-bottom:24px;line-height:1.5;}
+    .center{text-align:center;}
+
+    .lead{background:var(--orange-bg);border-radius:var(--radius);padding:20px 22px;font-size:.95rem;color:#8A4A1E;}
+    .lead b{color:var(--orange);}
+
+    .info-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:8px 24px;}
+    .info-row{display:flex;align-items:flex-start;gap:14px;padding:16px 0;border-bottom:1px dashed var(--border);}
+    .info-row:last-child{border-bottom:none;}
+    .info-row i{width:38px;height:38px;flex-shrink:0;background:var(--orange-bg);color:var(--orange);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.05rem;margin-top:2px;}
+    .info-row .k{font-size:.78rem;color:var(--text-sub);margin-bottom:2px;}
+    .info-row .v{font-weight:700;font-size:1rem;line-height:1.7;}
+    .info-row .v small{font-weight:400;color:var(--text-sub);}
+
+    .notice{margin-top:16px;background:#FFF7D6;color:#7A5400;border-radius:12px;padding:14px 18px;font-size:.9rem;line-height:1.8;}
+    .notice b{color:#B5590A;}
+    .notice .h{font-weight:900;color:#B5590A;display:block;margin-bottom:4px;}
+
+    /* steps */
+    .steps{display:grid;gap:14px;}
+    .step{display:flex;gap:14px;background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow);}
+    .step__n{width:34px;height:34px;flex-shrink:0;background:var(--navy);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-family:'Poppins',sans-serif;}
+    .step h3{font-size:1.02rem;font-weight:900;color:var(--navy);margin-bottom:2px;}
+    .step p{font-size:.88rem;color:var(--text-sub);}
+
+    /* table */
+    .tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;font-size:.9rem;box-shadow:var(--shadow);}
+    .tbl th{background:var(--navy);color:#fff;padding:11px 10px;text-align:left;font-size:.82rem;}
+    .tbl td{padding:12px 10px;border-bottom:1px solid var(--border);vertical-align:top;}
+    .tbl tr:last-child td{border-bottom:none;}
+    .tbl .cls{font-weight:900;color:var(--navy);white-space:nowrap;}
+    .tbl .bare{color:var(--orange);font-weight:700;}
+    .maplink{color:var(--orange);font-weight:700;display:inline-flex;align-items:flex-start;gap:5px;text-decoration:underline;text-underline-offset:2px;}
+    .maplink i{margin-top:4px;font-size:.85em;}
+
+    /* cta */
+    .cta{background:linear-gradient(160deg,var(--orange),var(--orange-lt));color:#fff;text-align:center;padding:48px 20px;}
+    .cta h2{font-size:1.4rem;font-weight:900;margin-bottom:8px;}
+    .cta p{margin-bottom:24px;font-size:.92rem;}
+    .cta__btns{display:flex;flex-direction:column;gap:12px;max-width:360px;margin:0 auto;}
+    .cta__btn{display:flex;flex-direction:column;align-items:center;justify-content:center;background:#fff;color:var(--orange);font-weight:900;font-size:1.05rem;padding:15px 24px;border-radius:99px;box-shadow:0 6px 20px rgba(0,0,0,.18);}
+    .cta__btn small{font-weight:600;font-size:.72rem;color:var(--text-sub);margin-top:2px;}
+    .cta__btn--sub{background:transparent;color:#fff;border:2px solid #fff;box-shadow:none;}
+    .cta__btn--sub small{color:#FFE6D2;}
+    .cta__note{margin-top:16px;font-size:.82rem;color:#FFE6D2;}
+
+    /* faq */
+    details{background:#fff;border:1px solid var(--border);border-radius:var(--radius);margin-bottom:10px;overflow:hidden;}
+    summary{padding:16px 46px 16px 18px;font-size:.95rem;font-weight:700;color:var(--navy);cursor:pointer;list-style:none;position:relative;}
+    summary::-webkit-details-marker{display:none;}
+    summary::after{content:"\002B";position:absolute;right:18px;top:13px;font-size:1.3rem;color:var(--orange);font-weight:900;}
+    details[open] summary::after{content:"\2212";}
+    details .a{padding:0 18px 16px;font-size:.88rem;color:var(--text-sub);}
+
+    /* leave */
+    .leave{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:22px 24px;}
+    .leave h3{font-size:1.05rem;color:var(--navy);font-weight:900;line-height:1.6;}
+    .leave .ex{background:var(--orange-bg);border-radius:12px;padding:11px 14px;font-size:.9rem;color:#8A4A1E;margin:12px 0;}
+    .leave .ex b{color:var(--orange);}
+    .leave .warn{font-size:.82rem;color:var(--text-sub);}
+
+    footer{background:var(--navy);color:#B9C2E0;text-align:center;padding:34px 20px;font-size:.82rem;}
+    footer .fn{color:#fff;font-weight:900;font-size:1.05rem;margin-bottom:12px;}
+    footer .contact a{display:inline-flex;align-items:center;gap:8px;color:#fff;font-weight:900;font-size:1rem;background:rgba(255,255,255,.12);padding:10px 20px;border-radius:99px;margin:5px;}
+    footer .fnote{margin-top:16px;color:#8E99C4;font-size:.78rem;}
+  
+    .hero__date{display:inline-block;margin-top:18px;background:rgba(255,255,255,.12);border-radius:99px;padding:6px 16px;font-size:.85rem;color:#fff;}
+    .points{display:grid;gap:14px;}
+    .point{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px 20px;display:flex;gap:14px;}
+    .point__n{width:36px;height:36px;flex-shrink:0;background:var(--orange);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-family:'Poppins',sans-serif;}
+    .point h3{font-size:1.05rem;font-weight:900;color:var(--navy);margin-bottom:4px;line-height:1.5;}
+    .point .price{font-family:'Poppins','Noto Sans JP',sans-serif;font-size:1.6rem;font-weight:900;color:var(--orange);line-height:1.3;}
+    .point .price small{font-size:.85rem;color:var(--text-sub);font-weight:700;margin-left:2px;}
+    .point p{font-size:.88rem;color:var(--text-sub);}
+    .point p b{color:var(--navy);}
+    .msg{background:#fff;border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow);padding:24px;font-size:.95rem;}
+    .msg p+p{margin-top:12px;}
+    .msg .sign{text-align:right;font-weight:700;color:var(--navy);margin-top:16px;}
+    .merits{display:grid;gap:10px;margin:16px 0 4px;}
+    .merit{display:flex;gap:10px;align-items:flex-start;background:var(--orange-bg);border-radius:12px;padding:12px 14px;font-size:.92rem;color:#8A4A1E;font-weight:700;}
+    .merit i{color:var(--orange);margin-top:5px;}
+    .timeline{display:grid;gap:0;background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;}
+    .tl{display:flex;gap:14px;padding:14px 18px;border-bottom:1px solid var(--border);align-items:center;}
+    .tl:last-child{border-bottom:none;}
+    .tl__m{width:86px;flex-shrink:0;font-weight:900;color:var(--navy);}
+    .tl__t{display:flex;flex-wrap:wrap;gap:6px;}
+    .tag{display:inline-block;background:var(--orange-bg);color:var(--orange);font-weight:700;font-size:.8rem;padding:3px 10px;border-radius:99px;}
+    .tag--off{background:#EEF0F6;color:#9AA3BF;text-decoration:line-through;}
+    .tl--new{background:var(--navy);color:#fff;}
+    .tl--new .tl__m{color:#FFD56B;}
+
+    .hero{background:linear-gradient(160deg,rgba(26,36,86,.88),rgba(45,58,124,.82)),url('images/photo1.jpg') center/cover no-repeat;}
+    .photo-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;}
+    .photo-strip img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 35%;}
+    .photo-wide{border-radius:var(--radius);overflow:hidden;margin:0 0 20px;box-shadow:var(--shadow);}
+    .photo-wide img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:center 30%;}
+    .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0;}
+    .photo-pair img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;}
+    .caption{font-size:.78rem;color:var(--text-sub);text-align:center;margin-top:6px;}
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="https://kamechan-undo.jp/" class="logo"><span class="logo__icon"><i class="fa-solid fa-person-running"></i></span>かめちゃん<span>運動教室</span></a>
+      <a href="https://lin.ee/WT9hGvN" class="btn-line"><i class="fa-brands fa-line"></i> 相談する</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <span class="hero__badge"><i class="fa-solid fa-bullhorn"></i> 通っていただいている皆さまへ 大切なお願い</span>
+    <h1>2027年4月から<br>全クラス<em>「月謝制」</em>に<br>なります</h1>
+    <p>来年度の料金としくみの変更をまとめました🐢</p>
+    <span class="hero__date"><i class="fa-regular fa-calendar"></i> 2027年4月〜（来年度）</span>
+  </section>
+
+  <div class="photo-strip">
+    <img src="images/lp27_smile.jpg" alt="笑顔の男の子" loading="lazy" />
+    <img src="images/lp27_friends.jpg" alt="友だちと手をつないで笑顔" loading="lazy" />
+    <img src="images/lp27_balance.jpg" alt="バランスボールに挑戦" loading="lazy" />
+  </div>
+
+  <!-- 変更点 -->
+  <section>
+    <div class="container">
+      <span class="label">CHANGES</span>
+      <h2 class="title">来年度の変更点</h2>
+      <div class="points">
+        <div class="point"><span class="point__n">1</span><div>
+          <h3>月謝</h3>
+          <div class="price">5,500<small>円／月</small></div>
+          <p>きょうだいで参加の場合、<b>2人目は月4,500円</b></p>
+        </div></div>
+        <div class="point"><span class="point__n">2</span><div>
+          <h3>毎月1回、教室はお休みになります</h3>
+          <p>教室は<b>1年間で約40回</b>の開催です。<br>毎月の開催日は、会場の予約が取れる<b>前月の21日ごろ</b>にお知らせします。</p>
+        </div></div>
+        <div class="point"><span class="point__n">3</span><div>
+          <h3>振替ができます</h3>
+          <p>お休みした分は、<b>翌月末まで</b>ほかのクラスでも振替できます（予約制）。</p>
+        </div></div>
+        <div class="point"><span class="point__n">4</span><div>
+          <h3>5回券もあります</h3>
+          <div class="price">11,500<small>円／5回</small></div>
+          <p>有効期限3か月・ご本人のみ。<br>「毎週は通えないけど参加したい」という方はこちらをご利用ください。</p>
+        </div></div>
+        <div class="point"><span class="point__n">5</span><div>
+          <h3>年会費（スポーツ安全保険料込み）</h3>
+          <div class="price">5,000<small>円／年</small></div>
+          <p>毎年4月にお支払いいただきます。<br>来年度の途中から入会される場合：<b>10〜12月の入会 3,000円／1〜3月の入会 2,000円</b></p>
+        </div></div>
+        <div class="point"><span class="point__n">6</span><div>
+          <h3>4月から1年生になるお子さん</h3>
+          <p>希望される場合は、<b>1年生の間は幼児クラス</b>での参加もOKです。</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 理由 -->
+  <section class="section--bg">
+    <div class="container">
+      <span class="label">WHY</span>
+      <h2 class="title">なぜ月謝制にするの？</h2>
+      <div class="photo-wide"><img src="images/lp27_parachute.jpg" alt="みんなでパラバルーン" loading="lazy" /></div>
+      <div class="msg">
+        <p>ありがたいことに、現在、特に滑川のクラスではキャンセル待ちが続いています。</p>
+        <p>正直にお伝えすると、教室の運営はほぼ私1人で行っています。「子どもたちの運動ニガテを本気でなくしたい」という思いで、教室のほかにもイベントや研修など、さまざまな形で子どもたちと関わってきました。しかし、チケット制で毎回の人数が変わり、毎週休みなく続ける今の形では、一人ひとりに丁寧に関わり続けることに限界を感じています。</p>
+        <p>そこで来年度からは、月謝制で定員を決めてクラスのメンバーを固定させていただき、毎月1回は教室をお休みにさせてください。</p>
+        <div class="photo-pair">
+          <img src="images/lp27_together.jpg" alt="仲間と一緒に体を動かす" loading="lazy" />
+          <img src="images/lp27_cups.jpg" alt="紙コップタワーを積み上げる" loading="lazy" />
+        </div>
+        <div class="merits">
+          <div class="merit"><i class="fa-solid fa-people-group"></i>毎週同じ仲間と過ごすことで、安心して挑戦できる</div>
+          <div class="merit"><i class="fa-solid fa-stairs"></i>毎週の積み重ねで、「できた！」がつながっていく</div>
+          <div class="merit"><i class="fa-solid fa-eye"></i>人数が決まっているので、一人ひとりに目が届く</div>
+        </div>
+        <p>これからも長く、全力で子どもたちと向き合い続けるための変更です。ご理解いただけますと幸いです。</p>
+        <p class="sign">かめちゃん先生</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- チケット -->
+  <section>
+    <div class="container">
+      <span class="label">TICKET</span>
+      <h2 class="title">今お持ちのチケットについて</h2>
+      <div class="info-card">
+        <div class="info-row"><i class="fa-solid fa-ticket"></i><div class="v">2027年3月31日までお使いいただけます</div></div>
+        <div class="info-row"><i class="fa-solid fa-rotate-left"></i><div class="v">3月末で残ったチケットは返金いたします<br><small>ご購入時の1枚あたりの金額で返金します。</small></div></div>
+      </div>
+      <h3 class="title" style="font-size:1.1rem;margin:28px 0 14px;">チケット販売の終了スケジュール</h3>
+      <div class="timeline">
+        <div class="tl"><span class="tl__m">12月まで</span><span class="tl__t"><span class="tag">10枚券</span><span class="tag">5枚券</span><span class="tag">2枚券</span></span></div>
+        <div class="tl"><span class="tl__m">1月</span><span class="tl__t"><span class="tag tag--off">10枚券</span><span class="tag">5枚券</span><span class="tag">2枚券</span></span></div>
+        <div class="tl"><span class="tl__m">2〜3月</span><span class="tl__t"><span class="tag tag--off">10枚券</span><span class="tag tag--off">5枚券</span><span class="tag">2枚券</span></span></div>
+        <div class="tl tl--new"><span class="tl__m">4月〜</span><span class="tl__t">月謝制（月5,500円）／5回券</span></div>
+      </div>
+      <div class="notice">
+        <span class="h"><i class="fa-solid fa-circle-info"></i> ご注意ください</span>
+        ・<b>3月までに使いきれる枚数</b>でのご購入をおすすめします<br>
+        ・<b>1月以降に新しくご入会される方</b>は、入会時から月謝制でのご参加となります
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section--bg">
+    <div class="container">
+      <span class="label">FAQ</span>
+      <h2 class="title">よくある質問</h2>
+      <details><summary>きょうだいで通う場合の月謝は？</summary><div class="a">1人目は月5,500円、2人目は月4,500円です。</div></details>
+      <details><summary>毎週は通えないのですが…</summary><div class="a">5回券（11,500円・有効期限3か月・ご本人のみ）をご利用ください。</div></details>
+      <details><summary>お休みの週はいつわかりますか？</summary><div class="a">会場の予約が取れる前月の21日ごろに、翌月の開催日をお知らせします。</div></details>
+      <details><summary>今持っているチケットはどうなりますか？</summary><div class="a">2027年3月31日までお使いいただけます。3月末で残ったチケットは、ご購入時の1枚あたりの金額で返金いたします。</div></details>
+      <details><summary>4月から1年生です。どのクラスになりますか？</summary><div class="a">希望される場合は、1年生の間は幼児クラスでの参加もOKです。</div></details>
+      <details><summary>お支払い方法・お申し込み方法は？</summary><div class="a">詳しい内容は、1〜2月に改めてご案内いたします。</div></details>
+    </div>
+  </section>
+
+  <div class="photo-strip">
+    <img src="images/lp27_tobibako.jpg" alt="跳び箱の上から" loading="lazy" />
+    <img src="images/lp27_climb.jpg" alt="エアーマットを乗りこえる" loading="lazy" />
+    <img src="images/lp27_jump.jpg" alt="跳び箱からジャンプ" loading="lazy" />
+  </div>
+
+  <section class="cta">
+    <h2>ご不明な点・ご心配なことは</h2>
+    <p>いつでもLINEからお気軽にご連絡ください🐢</p>
+    <div class="cta__btns">
+      <a class="cta__btn" href="https://lin.ee/WT9hGvN" target="_blank" rel="noopener"><span><i class="fa-brands fa-line"></i> LINEで相談する</span><small>公式LINEにつながります</small></a>
+    </div>
+    <p class="cta__note">来年度も、子どもたちが「できた！」をたくさん感じられる教室にしていきます</p>
+  </section>
+
+  <footer>
+    <div class="fn">これからもどうぞよろしくお願いいたします🐢</div>
+    <div class="contact">
+      <a href="tel:08063566673"><i class="fa-solid fa-phone"></i> 080-6356-6673</a>
+      <a href="https://lin.ee/WT9hGvN"><i class="fa-brands fa-line"></i> LINEで相談</a>
+    </div>
+    <div class="fnote">かめちゃん運動教室｜滑川市・魚津市・黒部市</div>
+  </footer>
+
+</body>
+</html>
