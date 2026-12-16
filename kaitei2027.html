@@ -140,6 +140,21 @@
     .photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:18px 0;}
     .photo-pair img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;}
     .caption{font-size:.78rem;color:var(--text-sub);text-align:center;margin-top:6px;}
+    /* クラスの時間割 */
+    #class{scroll-margin-top:60px;}
+    .classes{display:grid;gap:14px;}
+    .class-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;}
+    .class-card__head{display:flex;align-items:center;gap:12px;background:var(--navy);color:#fff;padding:12px 18px;}
+    .class-card__day{width:40px;height:40px;flex-shrink:0;background:var(--orange);border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:1.15rem;}
+    .class-card__name{font-weight:900;font-size:1.1rem;line-height:1.4;}
+    .class-card__body{padding:16px 18px;}
+    .class-times{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px;}
+    .class-time{background:var(--orange-bg);border-radius:12px;padding:10px 8px;text-align:center;}
+    .class-time small{display:block;font-size:.8rem;font-weight:700;color:#8A4A1E;}
+    .class-time b{font-size:1.08rem;font-weight:900;color:var(--navy);white-space:nowrap;}
+    .class-info{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;}
+    .class-info+.class-info{margin-top:6px;}
+    .class-info>i{color:var(--orange);width:18px;text-align:center;margin-top:6px;flex-shrink:0;}
   </style>
 </head>
 <body>
@@ -201,8 +216,66 @@
     </div>
   </section>
 
+  <!-- クラスの時間割 -->
+  <section class="section--bg" id="class">
+    <div class="container">
+      <span class="label">CLASS</span>
+      <h2 class="title">来年度のクラス一覧</h2>
+      <div class="classes">
+        <div class="class-card">
+          <div class="class-card__head"><span class="class-card__day">水</span><h3 class="class-card__name">水曜・魚津クラス</h3></div>
+          <div class="class-card__body">
+            <div class="class-times">
+              <div class="class-time"><small>幼児</small><b>18:00〜19:00</b></div>
+              <div class="class-time"><small>小学生</small><b>19:00〜20:00</b></div>
+            </div>
+            <div class="class-info"><i class="fa-solid fa-location-dot"></i><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%A4%A7%E7%94%BA%E3%82%B3%E3%83%9F%E3%83%A5%E3%83%8B%E3%83%86%E3%82%A3%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%20%E9%AD%9A%E6%B4%A5%E5%B8%82" target="_blank" rel="noopener">大町コミュニティセンター 2階</a></div>
+            <div class="class-info"><i class="fa-solid fa-shoe-prints"></i><span>うわばきが必要です</span></div>
+          </div>
+        </div>
+        <div class="class-card">
+          <div class="class-card__head"><span class="class-card__day">金</span><h3 class="class-card__name">金曜・滑川クラス</h3></div>
+          <div class="class-card__body">
+            <div class="class-times">
+              <div class="class-time"><small>幼児</small><b>18:00〜19:00</b></div>
+              <div class="class-time"><small>小学生</small><b>19:00〜20:00</b></div>
+            </div>
+            <div class="class-info"><i class="fa-solid fa-location-dot"></i><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%BB%91%E5%B7%9D%E5%B8%82%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC" target="_blank" rel="noopener">滑川市総合体育センター 柔道場</a></div>
+            <div class="class-info"><i class="fa-solid fa-shoe-prints"></i><span>はだしで行います（うわばき不要）</span></div>
+          </div>
+        </div>
+        <div class="class-card">
+          <div class="class-card__head"><span class="class-card__day">土</span><h3 class="class-card__name">土曜・黒部クラス</h3></div>
+          <div class="class-card__body">
+            <div class="class-times">
+              <div class="class-time"><small>幼児</small><b>10:00〜11:00</b></div>
+              <div class="class-time"><small>小学生</small><b>11:00〜12:00</b></div>
+            </div>
+            <div class="class-info"><i class="fa-solid fa-location-dot"></i><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=%E9%BB%92%E9%83%A8%E5%8B%A4%E5%8A%B4%E9%9D%92%E5%B0%91%E5%B9%B4%E3%83%9B%E3%83%BC%E3%83%A0" target="_blank" rel="noopener">黒部勤労青少年ホーム</a></div>
+            <div class="class-info"><i class="fa-solid fa-shoe-prints"></i><span>うわばきが必要です</span></div>
+          </div>
+        </div>
+        <div class="class-card">
+          <div class="class-card__head"><span class="class-card__day">土</span><h3 class="class-card__name">土曜・滑川クラス</h3></div>
+          <div class="class-card__body">
+            <div class="class-times">
+              <div class="class-time"><small>幼児</small><b>13:00〜14:00</b></div>
+              <div class="class-time"><small>小学生</small><b>14:00〜15:00</b></div>
+            </div>
+            <div class="class-info"><i class="fa-solid fa-location-dot"></i><a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%BB%91%E5%B7%9D%E5%B8%82%E7%B7%8F%E5%90%88%E4%BD%93%E8%82%B2%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC" target="_blank" rel="noopener">滑川市総合体育センター 柔道場</a></div>
+            <div class="class-info"><i class="fa-solid fa-shoe-prints"></i><span>はだしで行います（うわばき不要）</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="notice">
+        ・<b>毎月1回はお休み</b>です。開催日は<b>前月の21日ごろ</b>にお知らせします<br>
+        ・<b>会場名をタップ</b>すると地図が開きます
+      </div>
+    </div>
+  </section>
+
   <!-- 理由 -->
-  <section class="section--bg">
+  <section>
     <div class="container">
       <span class="label">WHY</span>
       <h2 class="title">なぜ月謝制にするの？</h2>
@@ -227,7 +300,7 @@
   </section>
 
   <!-- チケット -->
-  <section>
+  <section class="section--bg">
     <div class="container">
       <span class="label">TICKET</span>
       <h2 class="title">今お持ちのチケットについて</h2>
@@ -251,7 +324,7 @@
   </section>
 
   <!-- FAQ -->
-  <section class="section--bg">
+  <section>
     <div class="container">
       <span class="label">FAQ</span>
       <h2 class="title">よくある質問</h2>
